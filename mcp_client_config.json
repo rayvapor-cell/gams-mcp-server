@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "gams_mcp": {
+      "command": "<path-to>\\gams_mcp_server\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-X",
+        "utf8",
+        "<path-to>\\gams_mcp_server\\gams_mcp_server.py"
+      ],
+      "env": {
+        "GAMS_DIR": "C:\\Program Files\\GAMS\\51",
+        "GAMS_WORK_DIR": "%USERPROFILE%\\gams_workspace",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

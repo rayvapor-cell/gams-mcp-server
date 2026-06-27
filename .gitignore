@@ -1,0 +1,54 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ===== Virtual environments =====
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ===== Secrets / local env =====
+.env
+.env.*
+!.env.example
+
+# ===== Test / tooling caches =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ===== GAMS / MCP runtime artifacts =====
+gams_mcp_work/
+gams_workspace/
+*.lst
+*.gdx
+*.log
+*.lxi
+*.put
+_mcp_run.gms
+_validate.gms
+_validate.lst
+
+# ===== IDE / editor =====
+.idea/
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
